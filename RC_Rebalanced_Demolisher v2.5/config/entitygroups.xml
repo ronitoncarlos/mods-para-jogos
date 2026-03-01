@@ -1,0 +1,21 @@
+<configs>
+    <append xpath="/entitygroups">
+        
+        <entitygroup name="RC_Oliveira_zombieDemolition_Common">
+            <entity name="zombieDemolition" prob="1"/>
+        </entitygroup>
+
+        <entitygroup name="RC_Oliveira_zombieDemolition_Strong">
+            <entity name="RC_Oliveira_zombieDemolition_Strong" prob="1"/>
+        </entitygroup>
+
+        <entitygroup name="RC_Oliveira_zombieDemolition_Critical">
+            <entity name="RC_Oliveira_zombieDemolition_Critical" prob="1"/>
+        </entitygroup>
+
+        <entitygroup name="RC_Oliveira_zombieDemolition_Failure">
+            <entity name="RC_Oliveira_zombieDemolition_Failure" prob="1"/>
+        </entitygroup>
+
+    </append>
+</configs>

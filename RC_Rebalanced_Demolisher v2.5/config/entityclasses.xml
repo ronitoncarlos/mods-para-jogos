@@ -1,0 +1,81 @@
+<configs>
+
+    <!-- ================================================= -->
+    <!-- REALISTIC FAT COP                                -->
+    <!-- ================================================= -->
+
+    <set xpath="/entity_classes/entity_class[@name='zombieFatCop']/property[@name='Explosion.RadiusBlocks']/@value">2</set>
+    <set xpath="/entity_classes/entity_class[@name='zombieFatCop']/property[@name='Explosion.RadiusEntities']/@value">3</set>
+    <set xpath="/entity_classes/entity_class[@name='zombieFatCop']/property[@name='Explosion.BlockDamage']/@value">300</set>
+    <set xpath="/entity_classes/entity_class[@name='zombieFatCop']/property[@name='Explosion.EntityDamage']/@value">140</set>
+
+    <!-- ================================================= -->
+    <!-- DEMOLISHER VARIANTS       -->
+    <!-- ================================================= -->
+
+  
+    <append xpath="/entity_classes">
+
+        <!-- 🟢 Comum -->
+        <entity_class name="RC_Oliveira_zombieDemolition_Common" extends="zombieDemolition">
+
+            <property name="ModOwner" value="RC_Oliveira"/>
+
+            <property name="Explosion.RadiusBlocks" value="1.8"/>
+            <property name="Explosion.RadiusEntities" value="2"/>
+            <property name="Explosion.BlockDamage" value="1800"/>
+            <property name="Explosion.EntityDamage" value="200"/>
+            <property name="Explosion.DamageFalloff" value="true"/>
+            <property name="ExplodeDelay" value="2"/>
+
+        </entity_class>
+
+
+        <!-- 🟡 Forte -->
+        <entity_class name="RC_Oliveira_zombieDemolition_Strong" extends="zombieDemolition">
+
+            <property name="ModOwner" value="RC_Oliveira"/>
+
+            <property name="Explosion.RadiusBlocks" value="2.3"/>
+            <property name="Explosion.RadiusEntities" value="2.5"/>
+            <property name="Explosion.BlockDamage" value="2100"/>
+            <property name="Explosion.EntityDamage" value="240"/>
+            <property name="Explosion.DamageFalloff" value="true"/>
+            <property name="ExplodeDelay" value="2"/>
+
+        </entity_class>
+
+
+        <!-- 🔴 Crítico -->
+        <entity_class name="RC_Oliveira_zombieDemolition_Critical" extends="zombieDemolition">
+
+            <property name="ModOwner" value="RC_Oliveira"/>
+
+            <property name="Explosion.RadiusBlocks" value="2.8"/>
+            <property name="Explosion.RadiusEntities" value="3"/>
+            <property name="Explosion.BlockDamage" value="3000"/>
+            <property name="Explosion.EntityDamage" value="280"/>
+            <property name="Explosion.DamageFalloff" value="true"/>
+            <property name="ExplodeDelay" value="2"/>
+
+        </entity_class>
+
+
+        <!-- ⚫ Falha Controlada -->
+        <entity_class name="RC_Oliveira_zombieDemolition_Failure" extends="zombieDemolition">
+
+            <property name="ModOwner" value="RC_Oliveira"/>
+
+            <!-- Explosão praticamente nula mas ainda registrada -->
+            <property name="Explosion.RadiusBlocks" value="0.1"/>
+            <property name="Explosion.RadiusEntities" value="0.1"/>
+            <property name="Explosion.BlockDamage" value="1"/>
+            <property name="Explosion.EntityDamage" value="1"/>
+            <property name="Explosion.DamageFalloff" value="true"/>
+            <property name="ExplodeDelay" value="2"/>
+
+        </entity_class>
+
+    </append>
+
+</configs>

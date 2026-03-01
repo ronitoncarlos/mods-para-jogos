@@ -1,0 +1,9 @@
+Key,File,Type,UsedInMainMenu,NoTranslate,english,brazilian,portuguese,german,french,spanish,russian
+
+RC_Oliveira_zombieDemolition_Common,EntityClass,Entity,false,false,Demolisher (Common),Demolidor (Comum),Demolidor (Comum),Demolisher (Gewöhnlich),Démolisseur (Commun),Demoledor (Común),Подрывник (Обычный)
+
+RC_Oliveira_zombieDemolition_Strong,EntityClass,Entity,false,false,Demolisher (Strong),Demolidor (Forte),Demolidor (Forte),Demolisher (Stark),Démolisseur (Fort),Demoledor (Fuerte),Подрывник (Сильный)
+
+RC_Oliveira_zombieDemolition_Critical,EntityClass,Entity,false,false,Demolisher (Critical),Demolidor (Crítico),Demolidor (Crítico),Demolisher (Kritisch),Démolisseur (Critique),Demoledor (Crítico),Подрывник (Критический)
+
+RC_Oliveira_zombieDemolition_Failure,EntityClass,Entity,false,false,Demolisher (Failure),Demolidor (Falha),Demolidor (Falha),Demolisher (Fehler),Démolisseur (Échec),Demoledor (Fallo),Подрывник (Сбой)

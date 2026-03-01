@@ -1,0 +1,30 @@
+<configs>
+
+    <!-- ================================================= -->
+    <!-- RC_Oliveira Demolisher Spawn Override             -->
+    <!-- ================================================= -->
+
+    <!-- Remove spawn original dentro do spawner -->
+    <remove xpath="//spawner[@name='zombieDemolition']/gamestage/spawn[@group='zombieDemolition']"/>
+
+    <!-- Injeta seu sistema -->
+    <append xpath="//spawner[@name='zombieDemolition']/gamestage">
+
+        <!-- 🟢 60% -->
+        <spawn group="RC_Oliveira_zombieDemolition_Common" duration="10" prob="0.60"/>
+
+        <!-- 🟡 15% -->
+        <spawn group="RC_Oliveira_zombieDemolition_Strong" duration="10" prob="0.15"/>
+
+        <!-- 🔴 10% -->
+        <spawn group="RC_Oliveira_zombieDemolition_Critical" duration="10" prob="0.10"/>
+
+        <!-- ⚫ 5% -->
+        <spawn group="RC_Oliveira_zombieDemolition_Failure" duration="10" prob="0.05"/>
+
+        <!-- 💣 10% Vanilla -->
+        <spawn group="zombieDemolition" duration="10" prob="0.10"/>
+
+    </append>
+
+</configs>
